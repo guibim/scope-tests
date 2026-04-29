@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+
+# Environment — NEVER commit credentials
+.env
+.env.*
+.env.test.local
+
+# OS
+.DS_Store
+Thumbs.db

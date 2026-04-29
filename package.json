@@ -1,0 +1,31 @@
+{
+  "name": "scope-playwright",
+  "version": "1.0.0",
+  "description": "E2E test suite for Scope — a project management platform for architecture firms. Built with Playwright + TypeScript.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test smoke.spec.ts",
+    "test:desktop": "playwright test --project=desktop",
+    "test:mobile": "playwright test --project=mobile",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "typescript",
+    "portfolio"
+  ],
+  "author": "Guilherme Bim <github.com/guibim>",
+  "license": "MIT"
+}
